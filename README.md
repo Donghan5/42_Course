@@ -1,164 +1,126 @@
-# Donghan's 42 Paris Curriculum
+# 42 Paris Curriculum
 
-Index of my work at 42 Paris: the Common Core with its evaluation scores, followed by projects grouped by area.
-Common Core sources are in the `circle0` to `circle6` folders of this repository.
+Index of my projects at 42 Paris, with evaluation scores where recorded.
+Each project has its own repository. Work that was only kept here (piscine, exams, pipex) links to an
+[archived snapshot](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32) in this repository's history.
 
 - [Common Core](#common-core)
-- [Systems Programming](#systems-programming)
-- [Networking and Infrastructure](#networking-and-infrastructure)
-- [Artificial Intelligence](#artificial-intelligence)
-- [Security](#security)
-
----
+- [Outer Circle](#outer-circle)
+- [Piscine](#piscine)
 
 ## Common Core
 
-### Piscine
-#### C Piscine (C00 - C09 folders)
-- **Description**: C Piscine (the selection of 42) / 2 exercises with shell basics
-
----
-
-### C_Piscine_Reloaded
-#### ex00 - ex27 - Score: 100/100
-- **Description**: Before libft in the common course, a review of all piscine material
----
-
 ### Circle 0
-#### 📚 **libft** — Score: 120/100 (reason of file naming)
-- **Description**: Created my own C library, implementing functions such as those in `<stdlib.h>`
 
----
+| Project | Description | Score |
+|---|---|---|
+| [libft](https://github.com/Donghan5/libft) | C library with standard functions and linked-list helpers | 120/100 (reason: file naming) |
 
 ### Circle 1
-#### 🖨️ **ft_printf** — Score: 100/100
-- **Description**: Recreated the `printf` function in C with various format specifiers.
 
-#### 📜 **get_next_line** — Score: 125/100
-- **Description**: Built a function to read files line by line using static variables.
-
-#### 🖥️ **BornToBeRoot** — Score: 100/100
-- **Description**: Gained hands-on experience with virtual machines and basic system administration.
-
----
+| Project | Description | Score |
+|---|---|---|
+| [ft_printf](https://github.com/Donghan5/ft_printf) | `printf` with a subset of format specifiers | 100/100 |
+| [get_next_line](https://github.com/Donghan5/get_next_line) | Reads a file descriptor line by line using static variables | 125/100 |
+| Born2beRoot | Virtual machine and basic system administration (no repository) | 100/100 |
 
 ### Circle 2
-#### 🔄 **push_swap** — Score: 86/100
-- **Description**: Developed a sorting algorithm, focusing on optimizing operation counts.
 
-#### 📡 **minitalk** — Score: 125/100
-- **Description**: Learned inter-process communication using signals.
-
-#### 🎮 **so_long** — Score: 100/100
-- **Description**: Created a simple 2D game using the `mlx` graphics library.
-
-#### 🔗 **pipex** — Status: Not yet evaluated
-- **Description**: Built a command-line utility to simulate shell piping.
-
-#### **EXAM_RANK_02** — Score: 100/100 (basic c algorithm)
-
----
+| Project | Description | Score |
+|---|---|---|
+| [push_swap](https://github.com/Donghan5/push_swap) | Sorting with two stacks and a minimal number of operations | 86/100 |
+| [minitalk](https://github.com/Donghan5/minitalk) | Client-server communication over UNIX signals | 125/100 |
+| [so_long](https://github.com/Donghan5/so_long) | 2D game with MiniLibX | 100/100 |
+| [pipex](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/circle2/pipex) | Reproduces shell piping | Not evaluated |
+| [Exam Rank 02](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/circle2/exam_02) | Basic C algorithms | 100/100 |
 
 ### Circle 3
-#### 🧠 **philosophers** — Score: 100/100
-- **Description**: Gained understanding of concurrency, implementing threading with mutexes and semaphores.
 
-#### 🐚 **minishell** — Score: 116/100
-- **Description**: Built a custom shell in collaboration with **pzinurov**, implementing a functional shell interpreter.
-
-#### **EXAM_RANK_03** — Score: 100/100 (implement GNL or ft_printf)
-
----
+| Project | Description | Score |
+|---|---|---|
+| [philosophers](https://github.com/Donghan5/philosopher) | Dining philosophers with threads and mutexes | 100/100 |
+| [minishell](https://github.com/Donghan5/minishell) | Interactive shell (with pzinurov) | 116/100 |
+| [Exam Rank 03](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/circle3/exam_03) | get_next_line or ft_printf | 100/100 |
 
 ### Circle 4
-#### 🌐 **NetPractice** — Score: 100/100
-- **Description**: Learning networking fundamentals, including IP addressing and routing.
 
-#### 💻 **CPP Modules(CPP00 ~ CPP04)** — FINISH
-- **Description**: Building foundational knowledge in C++ and object-oriented programming.
-- **CPP00**: Start the basic of C++ **(Passed with 100/100)**
-- **CPP01**: Memory allocate with new **(Passed with 100/100)**.
-- **CPP02**: Treatment fixed value in C++ **(Passed with 100/100)** --> note: for the bsp I will add verification case area == 0
-- **CPP03**: The inheritance of C++ **(Passed with 100/100)**
-- **CPP04**: The polymorphism **(Passed with 96/100)** --> note: virtual pure was just one, it resolved
-
-#### 🪙 **MiniRT** - Score: 120/100 (4 bonus)
-- **Description**: Learning 3D design by using with `mlx library` and ray tracing ( collaboration with **pzinurov** )
-
-#### **EXAM_RANK_04** - Score: 100/100 (Microshell)
----
+| Project | Description | Score |
+|---|---|---|
+| [NetPractice](https://github.com/Donghan5/NetPractice) | IP addressing and routing exercises | 100/100 |
+| [CPP Module 00](https://github.com/Donghan5/CPP_Modules/tree/main/CPP00) | C++ basics | 100/100 |
+| [CPP Module 01](https://github.com/Donghan5/CPP_Modules/tree/main/CPP01) | Memory allocation with `new` | 100/100 |
+| [CPP Module 02](https://github.com/Donghan5/CPP_Modules/tree/main/CPP02) | Fixed-point numbers | 100/100 |
+| [CPP Module 03](https://github.com/Donghan5/CPP_Modules/tree/main/CPP03) | Inheritance | 100/100 |
+| [CPP Module 04](https://github.com/Donghan5/CPP_Modules/tree/main/CPP04) | Polymorphism | 96/100 |
+| [miniRT](https://github.com/Donghan5/miniRT) | Ray tracer with MiniLibX (with pzinurov) | 120/100 (4 bonus) |
+| [Exam Rank 04](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/circle4/exam_4) | microshell | 100/100 |
 
 ### Circle 5
 
-#### 💻 **CPP Modules(CPP05 ~ CPP09)** — FINISH
-- **Description**: Building foundational knowledge in C++ and object-oriented programming.
-- **CPP05**: This module is designed to help you understand Try/Catch and Exceptions in CPP. **(Passed with: 100/100)**
-- **CPP06**: This module is designed to help you understand the different casts in CPP. **(Passed with 100/100)**
-- **CPP07**: This module is designed to help you understand Templates in CPP. **(Passed with: 100/100)**
-- **CPP08**: This module is designed to help you understand templated containers, iterators and algorithms in CPP. **(Passed with: 100/100)**
-- **CPP09**: This module is designed to help you understand the containers in CPP. **(Passed with: 100/100)**
-
-#### 🌐 **webserv** - Pass: 125/100 (Collaboration with pzinurov)
-- **Description**: This project is here to make you write your own HTTP server. You will be able to test it with a real browser. HTTP is one of the most used protocol on internet. Knowing its arcane will be useful, even if you won't be working on a website.
-
-#### 🐬 **Inception** — Pass: 100/100 (note: need optimization, speed is too low)
-- **Description**: This project aims to broaden your knowledge of system administration by using Docker.
-                   You will virtualize several Docker images, creating them in your new personal virtual machine.
-
-#### **EXAM_RANK_05** - Pass: 100/100 (Basic c++ algorithm with polymorphism)
----
+| Project | Description | Score |
+|---|---|---|
+| [CPP Module 05](https://github.com/Donghan5/CPP_Modules/tree/main/CPP05) | Exceptions | 100/100 |
+| [CPP Module 06](https://github.com/Donghan5/CPP_Modules/tree/main/CPP06) | Casts | 100/100 |
+| [CPP Module 07](https://github.com/Donghan5/CPP_Modules/tree/main/CPP07) | Templates | 100/100 |
+| [CPP Module 08](https://github.com/Donghan5/CPP_Modules/tree/main/CPP08) | Templated containers, iterators and algorithms | 100/100 |
+| [CPP Module 09](https://github.com/Donghan5/CPP_Modules/tree/main/CPP09) | STL containers | 100/100 |
+| [webserv](https://github.com/Donghan5/webserv) | HTTP server in C++98 (with pzinurov) | 125/100 |
+| [Inception](https://github.com/Donghan5/inception) | Nginx, WordPress and MariaDB with Docker Compose | 100/100 |
+| Exam Rank 05 | C++ with polymorphism (no code kept) | 100/100 |
 
 ### Circle 6
 
-#### 💻 **ft_transcendence** - 125/100
-- **Description**: The last project of the common course 42.
-                   This project is centered around the design, development, and organization of a full-stack web application.
+| Project | Description | Score |
+|---|---|---|
+| [ft_transcendence](https://github.com/Donghan5/ft_transcendence) | Full-stack multiplayer Pong web application | 125/100 |
+| Exam Rank 06 | Small server in C (no code kept) | 100/100 |
 
-#### **EXAM_RANK_06** - Pass: 100/100 (Implement mini server in C)
+## Outer Circle
 
----
+Scores are listed only where they are recorded in the project repository.
 
-## Systems Programming
+### Systems Programming
 
-| Project | Summary |
-|---|---|
-| [malloc](https://github.com/Donghan5/malloc) | Dynamic memory allocator over `mmap` |
-| [nm](https://github.com/Donghan5/nm) | ELF symbol table reader |
-| [lem-ipc](https://github.com/Donghan5/lem-ipc) | Multi-process game over System V IPC |
-| [libasm](https://github.com/Donghan5/libasm) | libc functions in x86-64 assembly |
+| Project | Description | Score |
+|---|---|---|
+| [malloc](https://github.com/Donghan5/malloc) | Memory allocator over `mmap` | |
+| [nm](https://github.com/Donghan5/nm) | ELF symbol table reader | |
+| [lem-ipc](https://github.com/Donghan5/lem-ipc) | Multi-process game over System V IPC | |
+| [libasm](https://github.com/Donghan5/libasm) | libc functions in x86-64 assembly | |
+| [embedded_piscine](https://github.com/Donghan5/embedded_piscine) | Embedded systems piscine, modules 00-06 | |
 
-Common Core: [minishell](circle3/minishell), [philosophers](circle3/philosophers), [minitalk](circle2/minitalk).
+### Networking and Infrastructure
 
-## Networking and Infrastructure
+| Project | Description | Score |
+|---|---|---|
+| [ft_lgtm](https://github.com/Donghan5/ft_lgtm) | WebAssembly code playground observed with OpenTelemetry and the LGTM stack on K3s (with pzinurov) | Awaiting evaluation |
+| [badass](https://github.com/Donghan5/badass) | VXLAN and BGP EVPN in GNS3 | |
+| [inception-of-things](https://github.com/Donghan5/inception-of-things) | K3s, K3d and Argo CD ([manifests](https://github.com/Donghan5/iot-deployment-donghank)) | |
+| [cloud-1](https://github.com/Donghan5/cloud-1) | Ansible deployment of a containerized web stack | |
+| [ft_ping](https://github.com/Donghan5/ft_ping) | `ping` in C | In progress |
 
-| Project | Summary |
-|---|---|
-| [ft_lgtm](https://github.com/Donghan5/ft_lgtm) | WebAssembly code playground with OpenTelemetry and the LGTM stack on K3s |
-| [badass](https://github.com/Donghan5/badass) | VXLAN and BGP EVPN in GNS3 |
-| [inception-of-things](https://github.com/Donghan5/inception-of-things) | K3s, K3d and Argo CD |
-| [cloud-1](https://github.com/Donghan5/cloud-1) | Ansible deployment of a containerized web stack |
+### Artificial Intelligence
 
-Common Core: [webserv](circle5/webserv), [Inception](circle5/Inception), [NetPractice](circle4/NetPractice).
+| Project | Description | Score |
+|---|---|---|
+| [ft_linear_regression](https://github.com/Donghan5/ft_linear_regression) | Linear regression with gradient descent | |
+| [multilayer_perceptron](https://github.com/Donghan5/multilayer_perceptron) | Neural network written with NumPy | |
+| [total-perspective-vortex](https://github.com/Donghan5/total-perspective-vortex) | EEG motor-task classification with CSP and LDA | |
+| [Learn2Slither](https://github.com/Donghan5/Learn2Slither) | Reinforcement learning snake | In progress |
 
-## Artificial Intelligence
+### Security
 
-| Project | Summary |
-|---|---|
-| [ft_linear_regression](https://github.com/Donghan5/ft_linear_regression) | Linear regression with gradient descent |
-| [multilayer_perceptron](https://github.com/Donghan5/multilayer_perceptron) | Neural network written with NumPy |
-| [total-perspective-vortex](https://github.com/Donghan5/total-perspective-vortex) | EEG motor-task classification with CSP and LDA |
+| Project | Description | Score |
+|---|---|---|
+| [snow-crash](https://github.com/Donghan5/snow-crash) | Introductory Linux and web security challenges | 125/100 |
+| [rainfall](https://github.com/Donghan5/rainfall) | Binary exploitation: overflows, format strings, GOT overwrites | 125/100 |
+| [override](https://github.com/Donghan5/override) | Reverse engineering and binary exploitation | |
 
-## Security
+## Piscine
 
-| Project | Summary |
-|---|---|
-| [snow-crash](https://github.com/Donghan5/snow-crash) | Introductory Linux and web security challenges (score: 125/100) |
-| [rainfall](https://github.com/Donghan5/rainfall) | Binary exploitation: overflows, format strings, GOT overwrites |
-| [override](https://github.com/Donghan5/override) | Reverse engineering and binary exploitation |
+Selection and preparation exercises completed before the Common Core.
 
----
-
-This README captures my technical growth and the milestones (Following 42 Common course)
-I’ve achieved throughout my journey. Each project has brought new challenges,
-enhancing my problem-solving skills and deepening my understanding of software development.
-
+| Project | Description | Score |
+|---|---|---|
+| [C Piscine](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/piscine) | March 2024: shell, C00 to C09, Rush 00 and exams. Not every module was passed; C09 failed. | |
+| [C Piscine Reloaded](https://github.com/Donghan5/42_Course/tree/2b2ed4949c399065bf55e1d90369683d2cbf7c32/c_piscine_reloaded) | ex00 to ex27, a review of the piscine | 100/100 |
