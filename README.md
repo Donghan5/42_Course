@@ -150,8 +150,11 @@ Common Core: [webserv](circle5/webserv), [Inception](circle5/Inception), [NetPra
 
 ## Security
 
-Introductory wargame-style projects in binary exploitation and web and system security: `snow-crash`, `rainfall`
-and `override`.
+| Project | Summary |
+|---|---|
+| [snow-crash](https://github.com/Donghan5/snow-crash) | Introductory Linux and web security challenges (score: 125/100) |
+| [rainfall](https://github.com/Donghan5/rainfall) | Binary exploitation: overflows, format strings, GOT overwrites |
+| [override](https://github.com/Donghan5/override) | Reverse engineering and binary exploitation |
 
 ---
 
